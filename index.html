@@ -114,7 +114,7 @@ function confetti(){const c=document.getElementById('confetti'),x=c.getContext('
 function track(){try{let ls=null;try{ls=window.localStorage}catch(e){}const K='advent_d4p_logged';if(ls&&ls.getItem(K))return;
  const id=(ls&&ls.getItem('advent_uid'))||('Учень #'+Math.random().toString(36).slice(2,7).toUpperCase());try{ls&&ls.setItem('advent_uid',id)}catch(e){}
  const dev=/iPhone|iPad|Android|Mobile/i.test(navigator.userAgent)?'телефон':'компʼютер';const b=new URLSearchParams();b.append('entry.78849070','День 4 Преміум · '+id+' · '+dev);
- fetch('https://docs.google.com/forms/d/e/1FAIpQLSfktCjWTLMT3AsFgQ5AD-2ZPWpcxwkJYFamOQ-Pa-dWOo9d_A/formResponse',{method:'POST',mode:'no-cors',body:b}).then(()=>{try{ls&&ls.setItem(K,'1')}catch(e){}}).catch(()=>{})}catch(e){}}
+ fetch('https://docs.google.com/forms/d/e/1FAIpQLSfCslCGLIKrQe257dlBBYYJwyTvUcInDWgnfLEQCAzlBi28Rg/formResponse',{method:'POST',mode:'no-cors',body:b}).then(()=>{try{ls&&ls.setItem(K,'1')}catch(e){}}).catch(()=>{})}catch(e){}}
 // ---------- gift
 const g=document.getElementById('gift');let opened=false;
 function open(){if(opened)return;opened=true;track();g.classList.add('opening');setTimeout(()=>{g.classList.add('open');confetti()},600);setTimeout(()=>g.classList.add('gone'),2200)}
